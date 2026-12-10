@@ -244,4 +244,4 @@ Proyek Kelompok 14, Dasar-Dasar Pemrograman 1 (DDP 1) Kelas G, Fakultas Ilmu Kom
 | :--- | :--- | :--- |
 | Evans Anthony | [@evanskano](https://github.com/evanskano) / [@xvierpalopo](https://github.com/xvierpalopo) | Arsitektur full-stack, 3D POV Visualizer (Cinema XXI & Stadion GBK + Timelapse), mesin rekomendasi Pure Python, integrasi TMDB/OMDb & TikBuddy Gemini AI, checkout anti-double-booking & anti-IDOR, migrasi Supabase PostgreSQL, UI/UX responsif & tema 0s snap, pengujian & QA Chrome CDP, deployment Vercel, serta pembuatan dan editing video penjelasan/demo |
 | Faiq Syadeno Diage | [@faiqsyadeno](https://github.com/faiqsyadeno) | Pengembangan modul autentikasi/login dasar SQLite, logika diskon mahasiswa UI 15%, serta perekaman video penjelasan dan demo |
-| Nararya Ahsan Rajointan | [@plotzerene](https://github.com/plotzerene) | Inisialisasi repositori awal (1 commit awal, tanpa kontribusi implementasi lanjutan) |
+| Nararya Ahsan Rajointan | [@plotzerene](https://github.com/plotzerene) | Inisialisasi repositori awal (1 commit awal, tanpa kontribusi implementasi lanjutan) MATIL NIH BOS |
